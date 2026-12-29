@@ -6,9 +6,9 @@ Aspiring Full Stack Developer | Java & DSA Enthusiast
 </h3>
 
 <p align="center">
-  <a href="https://himanshu-thakur-webdev.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white"/>
-  </a>
+  <a href="https://portfolio-weld-seven-pdkfqjvzt2.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
   <a href="https://leetcode.com/u/CoderDud/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
@@ -115,15 +115,12 @@ real-time communication between connected users.
 - Event-driven architecture
 
 **Tech Stack:** Node.js, Express.js, Socket.IO, JavaScript
-
 ### 🌐 Personal Developer Portfolio
 
-A personal portfolio showcasing my technical skills,
-projects, education and coding achievements.
+A responsive personal portfolio showcasing my technical
+skills, projects, education and coding achievements.
 
-[View Live Portfolio](https://himanshu-thakur-webdev.netlify.app/)
-
----
+[🚀 View Live Portfolio](https://portfolio-weld-seven-pdkfqjvzt2.vercel.app/)
 
 ## 🏆 Coding Achievements
 
@@ -168,10 +165,9 @@ projects, education and coding achievements.
 
 ## 🤝 Connect With Me
 
-- 🌐 [Portfolio](https://himanshu-thakur-webdev.netlify.app/)
+- 🌐 [Portfolio](https://portfolio-weld-seven-pdkfqjvzt2.vercel.app/)
 - 💻 [GitHub](https://github.com/HimanshuThakur27)
 - 🧩 [LeetCode](https://leetcode.com/u/CoderDud/)
-
 ---
 
 <p align="center">
